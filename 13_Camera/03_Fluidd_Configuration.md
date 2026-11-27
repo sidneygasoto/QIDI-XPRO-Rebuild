@@ -17,8 +17,8 @@ Documentar a integração da câmera com o **Moonraker** e a interface **Fluidd*
 [webcam qidi_xpro]
 location: Impressora
 service: mjpegstreamer
-stream_url: http://192.168.10.126/webcam/?action=stream
-snapshot_url: http://192.168.10.126/webcam/?action=snapshot
+stream_url: /webcam/?action=stream
+snapshot_url: /webcam/?action=snapshot
 ```
 
 ## 2. Por que o stream **não** pode ficar em `:8080`
@@ -69,7 +69,7 @@ Arquivo completo versionado em [`nginx-fluidd.conf`](nginx-fluidd.conf).
 ```bash
 nginx -t && systemctl reload nginx
 curl -s -o /dev/null -w "%{http_code} %{content_type}\n" \
-     "http://192.168.10.126/webcam/?action=stream"
+     "/webcam/?action=stream"
 # esperado: 200 multipart/x-mixed-replace
 ```
 
@@ -82,3 +82,6 @@ ao abrir a página.
 |---|---|
 | 2026-07 | tentativa com `camera-streamer` (compilado sem libav; falhou) |
 | 2026-10-31 | uStreamer adotado; câmera no Fluidd via proxy `/webcam/` (mesma origem) |
+
+
+

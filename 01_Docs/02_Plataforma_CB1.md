@@ -436,6 +436,9 @@ eth0    UP
 wlan0   DOWN
 ```
 
+> **Captura de 2026-07.** O endereço atual é **192.168.10.16**, com reserva fixada no pfSense
+> (2026-11-27). O `10.126` acima é registro histórico daquele momento, não o endereço vigente.
+
 ---
 
 ## Análise
