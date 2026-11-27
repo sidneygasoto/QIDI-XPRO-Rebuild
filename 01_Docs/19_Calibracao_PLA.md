@@ -151,7 +151,9 @@ X 200–245 saiu da chapa. A malha, porém, está correta: ela é medida em **co
 sonda alcança X=253 sobre o aço (se não houvesse chapa, a calibração teria falhado com
 `No trigger on probe after full movement`).
 
-**Regra:** posicionar impressões em X ≤ 210 e Y ≤ 145.
+**Regra:** área de impressão **220 × 150 × 158 mm** (medida pelo usuário em 2026-11-27). O home
+mecânico fica em X 265,0 · Y 165,3 · Z 158,4 — muito além da área útil, o que explica o curso do
+eixo (265) ter sido confundido com o tamanho da mesa.
 
 ## 10.3 Artefatos do gcode feito à mão
 
@@ -159,3 +161,4 @@ Nas torres de PA aparecem marcas no canto a cada ~1,6 mm (oito camadas): são as
 onde o `SET_PRESSURE_ADVANCE` muda. Não são defeito da máquina nem do PA. Para os testes que faltam
 (temperatura e retração), preferir as calibrações nativas do Orca, que geram geometria e
 resfriamento corretos.
+
