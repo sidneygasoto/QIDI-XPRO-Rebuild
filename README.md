@@ -175,6 +175,8 @@ criados aparecem como pendentes.
 | 16_Sensores_Filamento.md | Sensores de fim de filamento — ligação e configuração | ✅ |
 | 17_Relay_Firmware.md | Firmware do relé — análise do binário e modificação | ✅ |
 | 18_Obico.md | Câmera (uStreamer) e cliente Obico | ✅ |
+| 19_Calibracao_PLA.md | Calibração do PLA Silk (Z, PA, fluxo) | ✅ |
+| 20_OrcaSlicer.md | Perfis do fatiador e conexão com a impressora | ✅ |
 
 A configuração operacional **não** fica em `01_Docs/`: ela é versionada em
 [`03_Klipper_Config/`](03_Klipper_Config/README.md), espelho da CB1.
