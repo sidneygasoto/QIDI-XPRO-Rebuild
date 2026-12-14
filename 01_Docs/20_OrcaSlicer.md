@@ -96,6 +96,12 @@ O `PRINT_START` acima casa com a macro do Klipper, que aceita `BED=` e ignora `H
 A macro faz `M140`, `G28`, `M190`, carrega a malha e zera o extrusor; o aquecimento do bico vem nas
 linhas seguintes do próprio gcode de início.
 
+> **A linha do bico precisa ser `M109`, não `M104`.** O perfil de fábrica da Qidi trazia
+> `M104 S[nozzle_temperature_initial_layer]` — que só define o alvo e **não espera** o bico atingir a
+> temperatura, então o extrusor começa a purgar frio. Corrigido em 2026-12-14 para
+> `M109 S[nozzle_temperature_initial_layer]`. Como a macro `PRINT_START` não trata `HOTEND=`, essa é
+> a única linha que garante o bico quente antes da purga.
+
 `physical_printer\QIDI X-Pro (Moonraker).json`:
 
 ```json
